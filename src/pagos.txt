@@ -1,0 +1,2 @@
+idPago,monto,metodoPago,fechaPago
+<uuid>,360.00,tarjeta,2025-10-22T22:15:30

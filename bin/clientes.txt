@@ -1,0 +1,2 @@
+id,nombre,email
+C001,Axel,axel@example.com

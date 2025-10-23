@@ -1,0 +1,2 @@
+idReserva,clienteId,alojamientoCodigo,fechaEntrada,fechaSalida,total
+<uuid>,C001,H001,2025-11-01,2025-11-04,360.00

@@ -1,0 +1,4 @@
+tipo,codigo,nombre,ubicacion,precio,extra1,extra2
+HOTEL,H001,Hotel Sol,Bogotá,120.0,4,true
+APARTAMENTO,A001,Apart Luxe,Medellín,80.0,2,false
+CABANA,CB01,Cabaña Verde,Salento,100.0,montaña,6
